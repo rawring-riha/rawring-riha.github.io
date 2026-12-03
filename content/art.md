@@ -95,25 +95,35 @@ draft: false
 <!-- Filter buttons -->
 <div class="filter-buttons">
   <button class="active" data-filter="all">All</button>
-  <button data-filter="digital">Digital</button>
-  <button data-filter="sketch">Sketch</button>
-  <button data-filter="mixed">Mixed Media</button>
+  <button data-filter="poster">Posters</button>
+  <button data-filter="ink">Inking</button>
+  <button data-filter="paintings">Paintings</button>
+  <button data-filter="pastel">Oil Pastels</button>
 </div>
 
 <!-- Art gallery -->
 <div class="gallery">
-  <img src="/img/art/11.jpeg" data-tags="sketch" alt="Sketch 1">
-  <img src="/img/art/31.jpeg" data-tags="sketch" alt="Sketch 3">
-  <img src="/img/art/1.jpg" data-tags="sketch" alt="Sketch 1">
-  <img src="/img/art/2.png" data-tags="sketch" alt="Sketch 2">
-  <img src="/img/art/3.png" data-tags="sketch" alt="Sketch 3">
- 
-  <img src="/img/art/4.png" data-tags="sketch" alt="Sketch 4">
-  <img src="/img/art/21.jpeg" data-tags="sketch" alt="Sketch 2">
-  <img src="/img/art/5.jpg" data-tags="sketch" alt="Sketch 5">
-  <img src="/img/art/6.png" data-tags="sketch" alt="Sketch 2">
-  <img src="/img/art/7.jpg" data-tags="sketch" alt="Sketch 3">
-  <img src="/img/art/8.png" data-tags="sketch" alt="Sketch 4">
+  <img src="/img/art/feline_daycare.jpeg" data-tags="pastel" alt="Feline Daycare - Cats of Kochi - 1">
+  <img src="/img/art/badger.png" data-tags="poster" alt="Sketch 3">
+  <img src="/img/art/acab.png" data-tags="poster" alt="Sketch 1">
+  <img src="/img/art/ixora.jpg" data-tags="pastel" alt="Sketch 2">
+  <img src="/img/art/vulture.png" data-tags="poster" alt="Sketch 2">
+  <img src="/img/art/lapwing.png" data-tags="poster" alt="Sketch 4">
+  <img src="/img/art/weirdaf.png" data-tags="poster" alt="Sketch 5">
+  <img src="/img/art/mithun.jpg" data-tags="painting" alt="Sketch 2">
+  <img src="/img/art/oleander.png" data-tags="poster" alt="Sketch 3">
+  <img src="/img/art/playtime.jpeg" data-tags="pastel" alt="Sketch 5">
+  <img src="/img/art/gangsters.jpeg" data-tags="paster" alt="Sketch 2">
+  <img src="/img/art/claws.jpg" data-tags="poster" alt="Sketch 3">
+  <img src="/img/art/rhinobeetle.png" data-tags="ink" alt="Sketch 4">
+  <img src="/img/art/livingroots.jpg" data-tags="ink" alt="Sketch 4">
+  <img src="/img/art/vision.jpg" data-tags="painting" alt="Sketch 4">
+  <img src="/img/art/elephant.jpeg" data-tags="ink" alt="Sketch 5">
+ <img src="/img/art/workshop.png" data-tags="poster" alt="Sketch 2">
+  <img src="/img/art/yawn.png" data-tags="ink" alt="Sketch 3">
+  
+  <img src="/img/art/deathhawk.png" data-tags="ink" alt="Sketch 5">
+  <img src="/img/art/butterdie.png" data-tags="ink" alt="Sketch 5">
 </div>
 
 <!-- Lightbox container -->
